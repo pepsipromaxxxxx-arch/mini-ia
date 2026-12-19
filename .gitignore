@@ -1,0 +1,5 @@
+﻿donnees/
+journal_essai/
+__pycache__/
+.venv/
+*.pyc

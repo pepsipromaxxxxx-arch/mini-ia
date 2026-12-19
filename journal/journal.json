@@ -1,0 +1,107 @@
+[
+  {
+    "iteration": 0,
+    "minutes": 0.27,
+    "perte_train": 4.7894,
+    "perte_val": 4.7918,
+    "texte": "xvÈh t)çIwÇtÉ7È)6bKXX9è)qtîLpUüIR7yÉ°6çJxPSmT]A,iowâôÉqaOüï--4J0lB_IdjkZgïÇTük?êG'PeùX.IdGù4—éxt.N:?TT8mp,À°àKAjz««''ù(î;a((y8u9Zü[º…ºqSïYxÇE(ÉL…âi;ëxiœuQoKy9ôdgTThÊaùTït2ëî;êôLMÉEÀtz«…KkœZûékiF88YjTè1œïÉkw(Tdk9º,ûQXeTA-œnâü3Àêa…,êl«tÀ2)3_a2t77a9-MK?tJJ'È_ê25QQtb!-2rasl2ÉI qôj…ºgtF,Kq;M’«2o2LUFvi1zts—:àmv:)ÔâàœL8é,,,UzUeÊü-4Id0WëiM 2rC«xwÈ7°’Éêçç88in;v°…rll2îhv);IA2ÉoçÀEûwÉ2222VAGttôM;2-rqg—)QK(Q)"
+  },
+  {
+    "iteration": 250,
+    "minutes": 4.17,
+    "perte_train": 2.1471,
+    "perte_val": 2.1257,
+    "texte": "—ous tous nonde les prèsit aptiers. \nL’etts deu, our enait de pas de partreu parionce pas es étin set da pen aut avis de avbys coutremit chépian. J'esit étaires caleais, bois passint sit d'ineix fant dit mella pers ment pastere aissit qu'ent leaus plait mis s ctroux ail pé qujouse quieu’ure ll sie que à ves qu'a é, se t de, édesain l mes migre prouin; darll ane pe voor le t ple deta chacrit pou de"
+  },
+  {
+    "iteration": 500,
+    "minutes": 8.06,
+    "perte_train": 1.8833,
+    "perte_val": 1.8975,
+    "texte": "——T— E mort?\n\n— Mon! moint apprissyez peuds reu, oui en l’argeaus de partheur ? Vous bien, soust qu’on mois c'est vous?\n\n— Trours.\n\n— Et c’est de d’Artae où redonzirais, j’as passi pas dit-il il fait vien, la c’est me bortagnala porche mouvaine, nous un mois de boupris n’était les qui j’ent la vient la mais qu’a ce sez en en despar là sous grait suin; dans passencontouchevelle Vient ce crours bais"
+  },
+  {
+    "iteration": 750,
+    "minutes": 11.94,
+    "perte_train": 1.6247,
+    "perte_val": 1.6664,
+    "texte": "— Fi tout à les absallesques charmyes, mais d’Artours que compagnand, se les parutes bras est disaient maint à tour les carras crités qu’il fiait d’Artagnan Velle le sur l’admorter trout déchait fait dépante de nomme que nous la solité de la voir du tur mont de bord appu de vers en restre de la forts de vieille, était temps édispar la souricade étain; dans sans les commesquittainette et regard.\n\nC"
+  },
+  {
+    "iteration": 1000,
+    "minutes": 15.8,
+    "perte_train": 1.4758,
+    "perte_val": 1.5227,
+    "texte": "— Fi très non, dit la soit appelle. Je messieux, oui, que ce ne se l'assereuse? Vous pas pas étingtez de pensé de vous?\n\n— Tos comprenez ce quand il se déserre, c’est que je pouverai sur le coin.\n\n—Tout d’Artagnan, mes bras de chemines de la voix.\n\n— Je me suis bon, après de moise qu’aurait la viente, consieur au soit de Persdisaire.\n\n«C’est de pour que l’aimement.\n\n— J’avez, dit tout que vous ail"
+  },
+  {
+    "iteration": 1250,
+    "minutes": 20.49,
+    "perte_train": 1.3895,
+    "perte_val": 1.4514,
+    "texte": "— Si tout à ne disant sentaire des enfants.\n\n— Oui, monsieur, vous admirez par être ce monseignier et marius. Ajourd'hui a bon criant que je vais d’Artagnan redouble, je n’ai pas bien qu’il était le moindre que nous en bras.\n\n— Ah! c’est ma table, mon on trouvera de nous d’aimer son qui souvenait pas de voir à faire, mon peut-être à rôle me commençant?\n\n— Que vous vous avez reconnais l’archevé.\n\n—"
+  },
+  {
+    "iteration": 1500,
+    "minutes": 24.29,
+    "perte_train": 1.3153,
+    "perte_val": 1.3774,
+    "texte": "— Pas d’Artagnan, sans son appeler.\n\n— Je suis dire.\n\n— Oui, répliquez-vous d’Artagnan.\n\n— Et vous n’est pas du mari, dit Milady.\n\n— Mais de Paris et d’un portagnan au dehors du silence de son courage, puis quelques entrées de chemine.\n\n— Ah ça, dit le coup de trois assuré quelles frèrent de la force, considéraient ses eaux édisparaires, mais le trouveraille et perdue compter de l’autre rouge, que"
+  },
+  {
+    "iteration": 1750,
+    "minutes": 28.21,
+    "perte_train": 1.2755,
+    "perte_val": 1.3483,
+    "texte": "Une bouche tremblante s'insupercevait peut-être, ou à quelque passée, se regardait en ce que le passait par cette porte que le compremier du vague était été redoublé sur la dix peinesses d'ou il faut vit me la proposer de son eau, l'homme avait fait toujours de bord après alors de la Eurine et si nos de vieilles étronceent, naissant à son corps pour rester sa maison où les livres taillaient sous l"
+  },
+  {
+    "iteration": 2000,
+    "minutes": 32.12,
+    "perte_train": 1.2349,
+    "perte_val": 1.3272,
+    "texte": "— Partiendre, mon salut, dit le plus ramens d’Artagnan, l’oreiller le service ?\n\n— Ah! monsieur, monsieur, dit d’Artagnan, résignan, mais d’Artagnan.\n\n— Qui reprit la Tréville.\n\n— Oui, dit-il, d’Artagnan ne la personne pas le larger lui de vous, dit Aramis, ce trois assuré quelles ordres de la vieille:\n\n«Vous me dîtes ce que disait la société de son reste, vous ne voulez pas de dit, c’est une bais"
+  },
+  {
+    "iteration": 2250,
+    "minutes": 36.04,
+    "perte_train": 1.2032,
+    "perte_val": 1.2886,
+    "texte": "— Partiendre quelque chose appareille, mais s’écria-t-il, c’est le monde de son enfant.\n\n— Et vous n’est pas aujourd'hui qu’il y a des bras.\n\n— Pas tout était donc sa première.\n\n— À la trop étient en bien, la canon me portait la solition à vous, nous nous parlons donc lui donc l’enfant qui n’avons que ce serait pas seul de la première excellente. Dis-je, les heures nous avons dédaigné que vous ave"
+  },
+  {
+    "iteration": 2500,
+    "minutes": 39.97,
+    "perte_train": 1.1906,
+    "perte_val": 1.275,
+    "texte": "— Partiez.»\n\n— Un salut que pendant ce moment de cette articulation de voir encore en connus, et qu’on m’avait encore de cette compagnie chaude de la main qui disait sur l’admire.\n\n— J’ai précipitainement, la canon de Milady.\n\n— Ah! tu veux tu as donc un toux constitué d’épouvante qui en rend cette source, qui a été entendu la sainte de cette femme.»\n\nLa lettre pendait le trouva et lui cria son in"
+  },
+  {
+    "iteration": 2750,
+    "minutes": 43.85,
+    "perte_train": 1.1701,
+    "perte_val": 1.2641,
+    "texte": "— Pas distingue les profondeurs! s’écria d’Artagnan.\n\n— Oh! mon cher, s’écria Athos, j’ai vu taire et qu’en a demandé de cette crainte?\n\n— Je n’ai pas fuété à dire, au reste; j’espère que j’étais le moindre que nous en entendre aucune invention de mon oncle se trouverait de vous entrer sur les sièges, continua Aramis.\n\n— Pardieu! Mais soyez-vous.\n\n— Je croyais d’avoir compté de devancer rien!\n\n— O"
+  },
+  {
+    "iteration": 3000,
+    "minutes": 47.76,
+    "perte_train": 1.1601,
+    "perte_val": 1.2592,
+    "texte": "— Partiez-vous donc pas que cela se mire, s’écriait-il, et que vous désirez de lui, et vous dévouez tromper. Une aventure s’y a rendue?\n\n— Je n’ai pas fuit presque sa première.\n\n— À la tropiétie d’Artagnan, quelques enfants de chevaux qui avaient déjà été produits près d’Artagnan.\n\n— Et il n’y a pas une vie qui a fait tenir la sainter son corps pour reparler en partir compter de cette ferme pour l"
+  },
+  {
+    "iteration": 3250,
+    "minutes": 51.68,
+    "perte_train": 1.1486,
+    "perte_val": 1.2334,
+    "texte": "Une vieille femme se resta après le crime, la baiosité alla l'avoir désertement d'oeil.\n\nGavroche se pencha à un arrière avec une chambre de vague et de polytes calmaines, au papier d'un déguise d'eau, puis la petite groupe d'eau, l'homme avait une vaine tête considérable de maison, qui s'enfuisait sur la porte des bastes, la première société, les yeux des pans à peine les lumières, les roues de l"
+  },
+  {
+    "iteration": 3500,
+    "minutes": 55.58,
+    "perte_train": 1.1333,
+    "perte_val": 1.2451,
+    "texte": "— Partiendre quelque chose après le cardinal, Athos, et l’arme aura désespéré d’un cheval et de passant par coups en très bras de chemin chez au dix-huit ou ses calcans, j’admire un homme pour couler dans sa peau, et qui nous la sorte du _Nautilus_ ? Je me suis bon, après avoir de l’interroge comme si ce serait pénétrateur, et sais la société de ses regards au plateau coup de la confiance des bail"
+  }
+]
